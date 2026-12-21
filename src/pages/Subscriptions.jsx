@@ -135,7 +135,7 @@ export default function Subscriptions() {
   } else if (subscriptions.length === 0 && subPageTab === 'subscriptions') {
     body = <p className="state-message">You haven’t subscribed to anyone yet. Open a profile and press Subscribe.</p>
   } else if (subscribers.length === 0 && subPageTab === 'subscribers') {
-    body = <p className="state-message">You don't currently have any subscribers. Create and published projects to attract Subscribers.</p>
+    body = <p className="state-message">You don't currently have any subscribers. Create and publish projects to attract subscribers.</p>
   } else if (subPageTab === 'subscriptions') {
     body = subscriptions.map(userData => (
       <SubscriptionPlacard
